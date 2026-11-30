@@ -1,0 +1,82 @@
+/* ============================================================
+   PRUEBA: estética minimalista monoespaciada en el inicio
+   (la misma identidad que las páginas de proyecto).
+   Para volver al estilo anterior, borrá la línea que carga
+   este archivo en index.html. Nada más cambia.
+   ============================================================ */
+
+body {
+  font-family: "IBM Plex Mono", ui-monospace, monospace;
+  font-size: 12px; letter-spacing: .02em;
+}
+
+/* Portada */
+.portada { font-family: "IBM Plex Mono", ui-monospace, monospace; }
+.portada__barra { padding-top: 20px; }
+.portada__lado { font-size: 11px; text-transform: uppercase; line-height: 1.6; }
+/* Nombre: Inter Tight Medium (opción B). Las otras opciones probadas:
+   A Inter Bold · C Instrument Serif · D Inter Tight en mayúsculas */
+.portada__nombre {
+  font-family: "Inter Tight", "Inter", sans-serif;
+  font-weight: 500; font-size: clamp(34px, 4.6vw, 88px);
+  letter-spacing: -.045em; text-transform: none;
+}
+.portada__categorias { padding: 0 4.5vw 28px 4.5vw; }
+.portada__categorias a { justify-self: center; }
+.portada__categorias a {
+  font-weight: 400; font-size: clamp(18px, 2.2vw, 36px);
+  letter-spacing: -.02em; text-transform: uppercase;
+  border-bottom-width: 1px;
+}
+.portada__categorias a::before {
+  content: "(0" counter(cat) ") "; counter-increment: cat;
+  font-size: .45em; vertical-align: top; letter-spacing: 0; margin-right: .3em;
+}
+.portada__categorias { counter-reset: cat; }
+
+/* Galería */
+.trabajo { padding: 40px 20px; }
+.filtro { font-size: 11px; letter-spacing: .04em; }
+.proyecto__cabecera { padding: 18px 0; }
+.proyecto__titulo {
+  font-family: "IBM Plex Mono", ui-monospace, monospace;
+  font-weight: 500; font-size: 13px; letter-spacing: .02em; text-transform: uppercase;
+}
+.proyecto__meta { font-size: 11px; text-transform: uppercase; }
+.proyecto__tira { height: 88px; margin-top: 12px; }
+
+/* Contacto y pie */
+.contacto, .pie { padding-left: 20px; padding-right: 20px; }
+.contacto h2 { font-size: 11px; letter-spacing: .04em; }
+.contacto p { font-size: 14px; text-transform: uppercase; }
+.pie { font-size: 11px; text-transform: uppercase; }
+
+/* Visor */
+.visor__pie { font-family: "IBM Plex Mono", ui-monospace, monospace; font-size: 11px; text-transform: uppercase; }
+
+@media (max-width: 900px) {
+  .portada__nombre { font-size: clamp(30px, 10vw, 72px); }
+  .portada__categorias a { font-size: clamp(20px, 6.4vw, 36px); }
+  .trabajo { padding: 32px 16px; }
+}
+
+/* ============ Sobre mí en mono ============ */
+.pagina-clara { font-family: "IBM Plex Mono", ui-monospace, monospace; font-size: 12px; letter-spacing: .01em; }
+.barra-clara { font-size: 11px; text-transform: uppercase; }
+.barra-clara__nombre { font-family: "Inter Tight", "Inter", sans-serif; font-weight: 500; font-size: 20px; letter-spacing: -.04em; text-transform: none; }
+.barra-clara nav { font-size: 11px; }
+.cv__nombre { font-family: "Inter Tight", "Inter", sans-serif; font-weight: 500; letter-spacing: -.04em; }
+.cv__rol, .cv__datos { font-size: 11px; text-transform: uppercase; }
+.pagina-clara .cv h2 { font-size: 11px; font-weight: 500; letter-spacing: .04em; text-transform: uppercase; }
+.cv h3 { font-size: 10px; letter-spacing: .06em; }
+.cv__central p { font-size: 13px; line-height: 1.65; }
+.cv__lista strong { font-weight: 500; text-transform: uppercase; font-size: 12px; }
+.cv__lista span { font-size: 12px; }
+.cv__simple { font-size: 12px; }
+
+/* ============ Video ============ */
+.videos { padding: 56px 20px; border-top: 1px solid var(--linea); }
+.videos h2 { font-size: 11px; letter-spacing: .04em; margin-bottom: 20px; }
+.lista-videos { grid-template-columns: repeat(auto-fill, minmax(min(100%, 640px), 1fr)); gap: 32px; }
+.video__pie { font-size: 11px; text-transform: uppercase; }
+.video__titulo { font-size: 13px; }

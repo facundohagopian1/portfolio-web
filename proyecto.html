@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Facundo Hagopian</title>
+  <meta name="description" content="Facundo Hagopian, fotografía. Montevideo, Uruguay.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/estilos.css">
+  <script src="assets/js/idioma.js"></script>
+</head>
+<body class="pagina-proyecto">
+
+  <header class="pp-barra">
+    <a href="index.html" class="pp-marca">Facundo Hagopian</a>
+    <a href="index.html#trabajo" class="pp-volver">(<span data-lang="es">Volver</span><span data-lang="en">Back</span>)</a>
+    <nav class="pp-nav">
+      <a href="index.html#trabajo"><span data-lang="es">Trabajo</span><span data-lang="en">Work</span></a>
+      <a href="sobre-mi.html"><span data-lang="es">Sobre mí</span><span data-lang="en">About</span></a>
+      <span class="selector-idioma"><button data-set-lang="es">ES</button><span>/</span><button data-set-lang="en">EN</button></span>
+    </nav>
+  </header>
+
+  <main class="pp">
+    <div class="pp-info">
+      <p class="pp-numero"></p>
+      <h1 class="pp-titulo"></h1>
+      <p class="pp-meta"></p>
+    </div>
+
+    <div class="pp-tira" id="tira" tabindex="0" aria-label="Fotos del proyecto"></div>
+
+    <p class="pp-ayuda">
+      <span data-lang="es">Deslizá para ver más · Click para ampliar</span>
+      <span data-lang="en">Scroll to see more · Click to enlarge</span>
+    </p>
+  </main>
+
+  <footer class="pp-barra pp-barra--pie">
+    <a href="index.html" class="pp-marca">Facundo Hagopian</a>
+    <a href="#" class="pp-anterior" id="anterior"></a>
+    <a href="#" class="pp-siguiente" id="siguiente"></a>
+  </footer>
+
+  <div id="visor" class="visor" hidden>
+    <button class="visor__cerrar" aria-label="Cerrar">×</button>
+    <button class="visor__nav visor__anterior" aria-label="Anterior">‹</button>
+    <img class="visor__imagen" alt="">
+    <button class="visor__nav visor__siguiente" aria-label="Siguiente">›</button>
+    <p class="visor__pie"></p>
+  </div>
+
+  <script src="assets/js/contenido.js"></script>
+  <script src="assets/js/proyecto.js"></script>
+</body>
+</html>

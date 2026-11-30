@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Facundo Hagopian | Fotografía</title>
+  <meta name="description" content="Fotografía de moda, escena, eventos y producto en Montevideo, Uruguay.">
+  <meta property="og:title" content="Facundo Hagopian | Fotografía">
+  <meta property="og:description" content="Moda, escena, eventos y producto. Montevideo, Uruguay.">
+  <meta property="og:image" content="fotos/portada/portada.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Inter+Tight:wght@500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/estilos.css">
+  <link rel="stylesheet" href="assets/css/mono.css"> <!-- PRUEBA estilo mono: borrá esta línea para volver al anterior -->
+  <script src="assets/js/idioma.js"></script>
+</head>
+<body>
+
+  <main>
+    <section id="inicio" class="portada">
+      <video class="portada__video" autoplay muted loop playsinline preload="auto"
+             poster="fotos/portada/portada.jpg">
+        <source src="videos/fondo-movil.mp4" type="video/mp4" media="(max-width: 900px)">
+        <source src="videos/fondo.mp4" type="video/mp4">
+      </video>
+      <div class="portada__velo"></div>
+
+      <header class="portada__barra">
+        <div class="portada__lado aparece" style="--retraso:.35s">
+          <p><span data-lang="es">Fotógrafo</span><span data-lang="en">Photographer</span></p>
+          <a href="sobre-mi.html" class="subrayado"><span data-lang="es">Sobre mí</span><span data-lang="en">About</span></a>
+        </div>
+        <h1 class="portada__nombre aparece" style="--retraso:.1s">Facundo Hagopian</h1>
+        <div class="portada__lado portada__lado--der aparece" style="--retraso:.35s">
+          <p><span data-lang="es">Realizador audiovisual</span><span data-lang="en">Filmmaker</span></p>
+          <a href="#contacto" class="subrayado"><span data-lang="es">Contacto</span><span data-lang="en">Contact</span></a>
+          <div class="selector-idioma"><button data-set-lang="es">ES</button><span>/</span><button data-set-lang="en">EN</button></div>
+        </div>
+      </header>
+
+      <nav class="portada__categorias" aria-label="Categorías / Categories">
+        <a href="#moda" class="aparece" style="--retraso:.6s"><span data-lang="es">Moda</span><span data-lang="en">Fashion</span></a>
+        <a href="#escena" class="aparece" style="--retraso:.7s"><span data-lang="es">Escena</span><span data-lang="en">Stage</span></a>
+        <a href="#eventos" class="aparece" style="--retraso:.8s"><span data-lang="es">Eventos</span><span data-lang="en">Events</span></a>
+        <a href="#videos" class="aparece" style="--retraso:.9s">Video</a>
+      </nav>
+    </section>
+
+    <section id="trabajo" class="trabajo">
+      <div class="filtros" role="tablist" aria-label="Categorías">
+        <button class="filtro activo" data-categoria="todo"><span data-lang="es">Todo</span><span data-lang="en">All</span></button>
+        <button class="filtro" data-categoria="moda"><span data-lang="es">Moda</span><span data-lang="en">Fashion</span></button>
+        <button class="filtro" data-categoria="teatro"><span data-lang="es">Escena</span><span data-lang="en">Stage</span></button>
+        <button class="filtro" data-categoria="eventos"><span data-lang="es">Eventos</span><span data-lang="en">Events</span></button>
+        <button class="filtro" data-categoria="producto"><span data-lang="es">Producto</span><span data-lang="en">Product</span></button>
+      </div>
+      <div id="galeria" class="galeria"></div>
+      <p id="galeria-vacia" class="vacio" hidden><span data-lang="es">Todavía no hay fotos cargadas en esta categoría.</span><span data-lang="en">No photos in this category yet.</span></p>
+    </section>
+
+    <section id="videos" class="videos">
+      <h2>(04) Video</h2>
+      <div id="lista-videos" class="lista-videos"></div>
+    </section>
+
+    <section id="contacto" class="contacto">
+      <h2><span data-lang="es">Contacto</span><span data-lang="en">Contact</span></h2>
+      <p><a href="mailto:facundo.hagopian1@gmail.com">facundo.hagopian1@gmail.com</a></p>
+      <p><a href="https://instagram.com/facu.hpn" target="_blank" rel="noopener">@facu.hpn</a></p>
+      <p><a href="sobre-mi.html"><span data-lang="es">Sobre mí</span><span data-lang="en">About me</span> →</a></p>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <p>© <span id="anio"></span> Facundo Hagopian</p>
+  </footer>
+
+  <div id="visor" class="visor" hidden>
+    <button class="visor__cerrar" aria-label="Cerrar">×</button>
+    <button class="visor__nav visor__anterior" aria-label="Anterior">‹</button>
+    <img class="visor__imagen" alt="">
+    <button class="visor__nav visor__siguiente" aria-label="Siguiente">›</button>
+    <p class="visor__pie"></p>
+  </div>
+
+  <script src="assets/js/contenido.js"></script>
+  <script src="assets/js/sitio.js"></script>
+</body>
+</html>

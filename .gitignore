@@ -1,0 +1,24 @@
+# Material de inspiración: queda solo en el disco
+referencias/
+
+# Archivos de trabajo pesados que no van a la web
+*.psd
+*.psb
+*.tif
+*.tiff
+*.cr2
+*.cr3
+*.nef
+*.arw
+*.dng
+*.mov
+
+# Sistema
+.DS_Store
+._*
+
+# Zips temporales de importación (se pueden borrar)
+_importar/
+
+# Videos originales pesados: quedan solo en el disco
+videos-originales/

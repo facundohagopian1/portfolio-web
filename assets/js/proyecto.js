@@ -47,6 +47,10 @@
   textos();
   document.addEventListener("idioma", textos);
 
+  // "Volver" lleva a la categoría del proyecto en la portada
+  const volverA = "index.html#" + ({ teatro: "escena" }[proyecto.categoria] || proyecto.categoria);
+  document.querySelectorAll(".pp-volver").forEach(a => a.href = volverA);
+
   // Tira de fotos
   const tira = document.getElementById("tira");
   proyecto.fotos.forEach((f, i) => {

@@ -80,3 +80,6 @@ body {
 .lista-videos { grid-template-columns: repeat(auto-fill, minmax(min(100%, 640px), 1fr)); gap: 32px; }
 .video__pie { font-size: 11px; text-transform: uppercase; }
 .video__titulo { font-size: 13px; }
+
+/* Prueba: portada sola, secciones bajo demanda */
+.portada__categorias.hay-activa a:not(.activa) { color: rgba(255,255,255,.5); border-bottom-color: rgba(255,255,255,.35); }

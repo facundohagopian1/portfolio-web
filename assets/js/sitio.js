@@ -130,15 +130,33 @@
     });
   }
 
-  // Links de la portada (#moda, #escena, #eventos...) filtran la galería
+  // Portada sola: las secciones de abajo aparecen recién al elegir una opción
   const ALIAS = { escena: "teatro" };
+  const SECCIONES = ["trabajo", "videos", "contacto"];
+  function mostrar(id) {
+    SECCIONES.forEach(s => document.getElementById(s).hidden = s !== id);
+    document.getElementById("pie").hidden = !id;
+    let alguna = false;
+    document.querySelectorAll(".portada__categorias a").forEach(a => {
+      const activa = !!id && a.getAttribute("href").slice(1) === location.hash.slice(1);
+      a.classList.toggle("activa", activa);
+      alguna = alguna || activa;
+    });
+    document.querySelector(".portada__categorias").classList.toggle("hay-activa", alguna);
+  }
   function filtrarPorHash() {
     const h = location.hash.slice(1);
-    const cat = ALIAS[h] || h;
-    const btn = document.querySelector(`.filtro[data-categoria="${cat}"]`);
-    if (!btn) return;
-    btn.click();
-    document.getElementById("trabajo").scrollIntoView({ behavior: "smooth" });
+    if (!h || h === "inicio") { mostrar(null); return; }
+    if (h === "videos" || h === "contacto") {
+      mostrar(h);
+    } else {
+      const cat = h === "trabajo" ? "todo" : (ALIAS[h] || h);
+      const btn = document.querySelector(`.filtro[data-categoria="${cat}"]`);
+      if (!btn) { mostrar(null); return; }
+      mostrar("trabajo");
+      btn.click();
+    }
+    requestAnimationFrame(() => document.getElementById(h === "videos" || h === "contacto" ? h : "trabajo").scrollIntoView({ behavior: "smooth" }));
   }
   window.addEventListener("hashchange", filtrarPorHash);
   // Al cambiar de idioma se vuelve a dibujar la galería con los títulos traducidos

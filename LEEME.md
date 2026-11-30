@@ -65,3 +65,8 @@ Para verla en tu compu: abrí `index.html` con doble clic en el navegador.
 
 - Texto de "Sobre mí".
 - Mail e Instagram reales en "Contacto".
+
+## Publicación (desde 2026-11-30)
+- Web: https://facundohagopian.com (Cloudflare Pages, proyecto "facundohagopian").
+- Código: github.com/facundohagopian1/portfolio-web. Cada cambio en la rama main se publica solo en ~3 minutos.
+- Visitas: Cloudflare → Workers & Pages → facundohagopian → Metrics → Web Analytics.

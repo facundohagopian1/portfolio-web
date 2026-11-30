@@ -7,6 +7,24 @@
 // "proyecto" agrupa las fotos bajo un título en la galería.
 // El orden de la lista es el orden en que aparecen en la web.
 const FOTOS = [
+  // ---- Moda ----
+
+  // Eterno 96 (fotos fijas del cortometraje)
+  { archivo: "moda/eterno-96-01.jpg", categoria: "moda", proyecto: "Eterno 96" },
+  { archivo: "moda/eterno-96-02.jpg", categoria: "moda", proyecto: "Eterno 96" },
+  { archivo: "moda/eterno-96-03.jpg", categoria: "moda", proyecto: "Eterno 96" },
+  { archivo: "moda/eterno-96-04.jpg", categoria: "moda", proyecto: "Eterno 96" },
+  { archivo: "moda/eterno-96-05.jpg", categoria: "moda", proyecto: "Eterno 96" },
+  { archivo: "moda/eterno-96-06.jpg", categoria: "moda", proyecto: "Eterno 96" },
+  { archivo: "moda/eterno-96-07.jpg", categoria: "moda", proyecto: "Eterno 96" },
+  { archivo: "moda/eterno-96-08.jpg", categoria: "moda", proyecto: "Eterno 96" },
+  { archivo: "moda/eterno-96-09.jpg", categoria: "moda", proyecto: "Eterno 96" },
+  { archivo: "moda/eterno-96-10.jpg", categoria: "moda", proyecto: "Eterno 96" },
+  { archivo: "moda/eterno-96-11.jpg", categoria: "moda", proyecto: "Eterno 96" },
+  { archivo: "moda/eterno-96-12.jpg", categoria: "moda", proyecto: "Eterno 96" },
+  { archivo: "moda/eterno-96-13.jpg", categoria: "moda", proyecto: "Eterno 96" },
+  { archivo: "moda/eterno-96-14.jpg", categoria: "moda", proyecto: "Eterno 96" },
+
   // ---- Moda, importadas de myportfolio ----
 
   // Clarizzza

@@ -398,12 +398,13 @@ const VIDEOS = [
   },
   {
     tipo: "archivo", archivo: "berrinche.mp4", poster: "berrinche.jpg",
-    titulo: "Berrinche",
+    titulo: "Berrinche", anio: "2026",
     rol: { es: "Cámara y color", en: "Camera and color grading" },
     direccion: "Inés Villamarzo",
   },
   { tipo: "archivo", archivo: "eterno-96.mp4", poster: "eterno-96.jpg",
     titulo: "Eterno 96",
+    rol: { es: "Cámara, color y foto fija", en: "Camera, color grading and stills" },
     direccion: "Paloma Bartesaghi",
   },
 ];

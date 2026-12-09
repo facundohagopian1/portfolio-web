@@ -247,12 +247,16 @@ html[lang="es"] .selector-idioma [data-set-lang="es"], html[lang="en"] .selector
 .pp-foto img { height: 100%; width: auto; display: block; user-select: none; }
 .pp-foto:hover { height: 60vh; }
 .pp-foto { opacity: 0; animation: aparecer .8s cubic-bezier(.2,.7,.2,1) forwards; animation-delay: calc(var(--i) * 60ms + .1s); }
+.pp-video { cursor: auto; height: 50vh; }
+.pp-video:hover { height: 60vh; }
+.pp-video video { height: 100%; width: auto; display: block; background: #000; }
 .pp-ayuda { text-align: center; color: var(--pp-suave); margin-top: 20px; }
 
 @media (hover: none), (max-width: 700px) {
   .pp-tira { height: auto; padding: 0 16px; gap: 8px; scroll-snap-type: x mandatory; cursor: auto; -webkit-mask-image: none; mask-image: none; }
   .pp-foto, .pp-foto:hover { height: auto; scroll-snap-align: center; }
   .pp-foto img { height: auto; max-height: 56vh; max-width: 86vw; }
+  .pp-video video { height: auto; max-height: 70vh; max-width: 86vw; }
   .pp-info { padding: 0 16px; }
   .pp-barra { grid-template-columns: 1fr auto; padding: 14px 16px; }
   .pp-volver { display: none; }

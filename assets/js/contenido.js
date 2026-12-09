@@ -255,6 +255,33 @@ const FOTOS = [
   { archivo: "teatro/juan-wauters-en-sala-verdi-12.jpg", categoria: "teatro", proyecto: "Juan Wauters en Sala Verdi" },
   { archivo: "teatro/juan-wauters-en-sala-verdi-13.jpg", categoria: "teatro", proyecto: "Juan Wauters en Sala Verdi" },
 
+  // Les Bons Vivants, Locanda (con reel: ver VIDEOS_PROYECTO)
+  { archivo: "eventos/les-bons-vivants-locanda-01.jpg", categoria: "eventos", proyecto: "Les Bons Vivants, Locanda" },
+  { archivo: "eventos/les-bons-vivants-locanda-02.jpg", categoria: "eventos", proyecto: "Les Bons Vivants, Locanda" },
+  { archivo: "eventos/les-bons-vivants-locanda-03.jpg", categoria: "eventos", proyecto: "Les Bons Vivants, Locanda" },
+  { archivo: "eventos/les-bons-vivants-locanda-04.jpg", categoria: "eventos", proyecto: "Les Bons Vivants, Locanda" },
+  { archivo: "eventos/les-bons-vivants-locanda-05.jpg", categoria: "eventos", proyecto: "Les Bons Vivants, Locanda" },
+  { archivo: "eventos/les-bons-vivants-locanda-06.jpg", categoria: "eventos", proyecto: "Les Bons Vivants, Locanda" },
+  { archivo: "eventos/les-bons-vivants-locanda-07.jpg", categoria: "eventos", proyecto: "Les Bons Vivants, Locanda" },
+  { archivo: "eventos/les-bons-vivants-locanda-08.jpg", categoria: "eventos", proyecto: "Les Bons Vivants, Locanda" },
+  { archivo: "eventos/les-bons-vivants-locanda-09.jpg", categoria: "eventos", proyecto: "Les Bons Vivants, Locanda" },
+  { archivo: "eventos/les-bons-vivants-locanda-10.jpg", categoria: "eventos", proyecto: "Les Bons Vivants, Locanda" },
+  { archivo: "eventos/les-bons-vivants-locanda-11.jpg", categoria: "eventos", proyecto: "Les Bons Vivants, Locanda" },
+  { archivo: "eventos/les-bons-vivants-locanda-12.jpg", categoria: "eventos", proyecto: "Les Bons Vivants, Locanda" },
+  { archivo: "eventos/les-bons-vivants-locanda-13.jpg", categoria: "eventos", proyecto: "Les Bons Vivants, Locanda" },
+  { archivo: "eventos/les-bons-vivants-locanda-14.jpg", categoria: "eventos", proyecto: "Les Bons Vivants, Locanda" },
+  { archivo: "eventos/les-bons-vivants-locanda-15.jpg", categoria: "eventos", proyecto: "Les Bons Vivants, Locanda" },
+  { archivo: "eventos/les-bons-vivants-locanda-16.jpg", categoria: "eventos", proyecto: "Les Bons Vivants, Locanda" },
+  { archivo: "eventos/les-bons-vivants-locanda-17.jpg", categoria: "eventos", proyecto: "Les Bons Vivants, Locanda" },
+  { archivo: "eventos/les-bons-vivants-locanda-18.jpg", categoria: "eventos", proyecto: "Les Bons Vivants, Locanda" },
+  { archivo: "eventos/les-bons-vivants-locanda-19.jpg", categoria: "eventos", proyecto: "Les Bons Vivants, Locanda" },
+  { archivo: "eventos/les-bons-vivants-locanda-20.jpg", categoria: "eventos", proyecto: "Les Bons Vivants, Locanda" },
+  { archivo: "eventos/les-bons-vivants-locanda-21.jpg", categoria: "eventos", proyecto: "Les Bons Vivants, Locanda" },
+  { archivo: "eventos/les-bons-vivants-locanda-22.jpg", categoria: "eventos", proyecto: "Les Bons Vivants, Locanda" },
+  { archivo: "eventos/les-bons-vivants-locanda-23.jpg", categoria: "eventos", proyecto: "Les Bons Vivants, Locanda" },
+  { archivo: "eventos/les-bons-vivants-locanda-24.jpg", categoria: "eventos", proyecto: "Les Bons Vivants, Locanda" },
+  { archivo: "eventos/les-bons-vivants-locanda-25.jpg", categoria: "eventos", proyecto: "Les Bons Vivants, Locanda" },
+
   // Moonlight Pde, shot on digital compact
   { archivo: "eventos/moonlight-pde-01.jpg", categoria: "eventos", proyecto: "Moonlight Pde, shot on digital compact" },
   { archivo: "eventos/moonlight-pde-02.jpg", categoria: "eventos", proyecto: "Moonlight Pde, shot on digital compact" },
@@ -393,6 +420,12 @@ const PROYECTOS_EN = {
   "Fundación SES, Cena de los Famosos": "Fundación SES, Celebrity Dinner",
   "Lanzamiento Vino, Ama Rose": "Ama Rose Wine Launch",
   "Distopía Urbana, Galería Cielo": "Distopía Urbana, Cielo Gallery",
+};
+
+// VIDEO DENTRO DE UN PROYECTO: aparece primero en la tira de su página.
+// Archivo MP4 en /videos (menos de 25 MB). La clave es el nombre exacto del proyecto.
+const VIDEOS_PROYECTO = {
+  "Les Bons Vivants, Locanda": { archivo: "les-bons-vivants-locanda.mp4", poster: "les-bons-vivants-locanda.jpg" },
 };
 
 // VIDEOS: dos opciones.

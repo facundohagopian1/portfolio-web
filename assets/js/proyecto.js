@@ -36,7 +36,8 @@
     document.querySelector(".pp-numero").textContent = `(${numero})`;
     document.querySelector(".pp-titulo").textContent = nombre(proyecto.nombre);
     document.querySelector(".pp-meta").textContent =
-      `${cat[lang]} · ${proyecto.fotos.length} ${lang === "en" ? "photos" : "fotos"}`;
+      `${cat[lang]} · ${proyecto.fotos.length} ${lang === "en" ? "photos" : "fotos"}` +
+      (typeof VIDEOS_PROYECTO !== "undefined" && VIDEOS_PROYECTO[proyecto.nombre] ? " · reel" : "");
     const sig = document.getElementById("siguiente");
     sig.href = "proyecto.html?p=" + siguiente.slug;
     sig.textContent = (lang === "en" ? "Next: " : "Siguiente: ") + nombre(siguiente.nombre) + " →";
@@ -51,12 +52,21 @@
   const volverA = "index.html#" + ({ teatro: "escena" }[proyecto.categoria] || proyecto.categoria);
   document.querySelectorAll(".pp-volver").forEach(a => a.href = volverA);
 
-  // Tira de fotos
+  // Tira de fotos (y el video del proyecto, si tiene, primero)
   const tira = document.getElementById("tira");
+  const video = typeof VIDEOS_PROYECTO !== "undefined" && VIDEOS_PROYECTO[proyecto.nombre];
+  if (video) {
+    const fig = document.createElement("figure");
+    fig.className = "pp-foto pp-video";
+    fig.style.setProperty("--i", 0);
+    fig.innerHTML = `<video src="videos/${video.archivo}" ${video.poster ? `poster="videos/${video.poster}"` : ""} controls playsinline preload="metadata"></video>`;
+    tira.appendChild(fig);
+  }
+  const desfase = video ? 1 : 0;
   proyecto.fotos.forEach((f, i) => {
     const fig = document.createElement("figure");
     fig.className = "pp-foto";
-    fig.style.setProperty("--i", i);
+    fig.style.setProperty("--i", i + desfase);
     const img = document.createElement("img");
     img.src = "fotos/" + f.archivo;
     img.alt = nombre(proyecto.nombre);

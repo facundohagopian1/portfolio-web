@@ -23,12 +23,15 @@ h2 { font-weight: 400; font-size: 13px; letter-spacing: .2em; text-transform: up
 
 /* Portada: video a pantalla completa */
 .portada {
-  position: relative; height: 100vh; height: 100svh; min-height: 560px;
+  position: relative; height: 100vh; height: 100dvh; min-height: 560px;
   overflow: hidden; color: #fff; background: #111;
   display: flex; flex-direction: column; justify-content: space-between;
   font-family: "Inter", var(--fuente);
 }
 .portada__video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+/* Con la portada sola (ninguna categoría abierta) el fondo de la página es oscuro,
+   así no aparece una franja clara abajo en el celular cuando la barra del navegador se esconde */
+body:has(> main > .portada):has(#pie[hidden]) { background: #111; }
 /* PRUEBA foto de portada: la modelo queda a la izquierda, se ancla ahí para que no se corte */
 .portada__foto img { width: 100%; height: 100%; object-fit: cover; object-position: 32% 0%; }
 /* Con la foto (más clara que el video) el velo es más fuerte y el texto lleva una sombra suave */

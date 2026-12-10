@@ -9,6 +9,16 @@
 const FOTOS = [
   // ---- Moda ----
 
+  // Rosarito Badel x Stdiotres
+  { archivo: "moda/rosarito-badel-x-stdiotres-01.jpg", categoria: "moda", proyecto: "Rosarito Badel x Stdiotres" },
+  { archivo: "moda/rosarito-badel-x-stdiotres-02.jpg", categoria: "moda", proyecto: "Rosarito Badel x Stdiotres" },
+  { archivo: "moda/rosarito-badel-x-stdiotres-03.jpg", categoria: "moda", proyecto: "Rosarito Badel x Stdiotres" },
+  { archivo: "moda/rosarito-badel-x-stdiotres-04.jpg", categoria: "moda", proyecto: "Rosarito Badel x Stdiotres" },
+  { archivo: "moda/rosarito-badel-x-stdiotres-05.jpg", categoria: "moda", proyecto: "Rosarito Badel x Stdiotres" },
+  { archivo: "moda/rosarito-badel-x-stdiotres-06.jpg", categoria: "moda", proyecto: "Rosarito Badel x Stdiotres" },
+  { archivo: "moda/rosarito-badel-x-stdiotres-07.jpg", categoria: "moda", proyecto: "Rosarito Badel x Stdiotres" },
+  { archivo: "moda/rosarito-badel-x-stdiotres-08.jpg", categoria: "moda", proyecto: "Rosarito Badel x Stdiotres" },
+
   // Eterno 96 (fotos fijas del cortometraje)
   { archivo: "moda/eterno-96-01.jpg", categoria: "moda", proyecto: "Eterno 96" },
   { archivo: "moda/eterno-96-02.jpg", categoria: "moda", proyecto: "Eterno 96" },

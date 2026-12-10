@@ -11,19 +11,26 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Inter+Tight:wght@500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/estilos.css?v=4">
+  <link rel="stylesheet" href="assets/css/estilos.css?v=5">
   <link rel="stylesheet" href="assets/css/mono.css?v=4"> <!-- PRUEBA estilo mono: borrá esta línea para volver al anterior -->
   <script src="assets/js/idioma.js?v=4"></script>
 </head>
 <body>
 
   <main>
-    <section id="inicio" class="portada">
+    <section id="inicio" class="portada portada--foto">
+      <!-- PRUEBA foto de portada (DSC08408). Para volver al video: borrá el <picture> y descomentá el <video> de abajo. -->
+      <picture class="portada__video portada__foto">
+        <source srcset="fotos/portada/portada-foto-movil.jpg" media="(max-width: 900px) and (orientation: portrait)">
+        <img src="fotos/portada/portada-foto.jpg" alt="" fetchpriority="high">
+      </picture>
+      <!--
       <video class="portada__video" autoplay muted loop playsinline preload="auto"
              poster="fotos/portada/portada.jpg">
         <source src="videos/fondo-movil.mp4" type="video/mp4" media="(max-width: 900px)">
         <source src="videos/fondo.mp4" type="video/mp4">
       </video>
+      -->
       <div class="portada__velo"></div>
 
       <header class="portada__barra">

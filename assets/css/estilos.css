@@ -29,6 +29,15 @@ h2 { font-weight: 400; font-size: 13px; letter-spacing: .2em; text-transform: up
   font-family: "Inter", var(--fuente);
 }
 .portada__video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+/* PRUEBA foto de portada: la modelo queda a la izquierda, se ancla ahí para que no se corte */
+.portada__foto img { width: 100%; height: 100%; object-fit: cover; object-position: 32% 0%; }
+/* Con la foto (más clara que el video) el velo es más fuerte y el texto lleva una sombra suave */
+.portada--foto .portada__velo { background: linear-gradient(to bottom, rgba(0,0,0,.45) 0%, rgba(0,0,0,.12) 20%, rgba(0,0,0,0) 34%, rgba(0,0,0,0) 62%, rgba(0,0,0,.50) 100%); }
+.portada--foto .portada__barra, .portada--foto .portada__categorias { text-shadow: 0 1px 12px rgba(0,0,0,.25); }
+@media (max-width: 900px) and (orientation: portrait) {
+  .portada__foto img { object-position: 50% 40%; }
+  .portada--foto .portada__velo { background: linear-gradient(to bottom, rgba(0,0,0,.55) 0%, rgba(0,0,0,.30) 20%, rgba(0,0,0,0) 32%, rgba(0,0,0,0) 55%, rgba(0,0,0,.62) 100%); }
+}
 /* Velo sutil arriba y abajo para que el texto blanco se lea sobre tomas claras */
 .portada__velo {
   position: absolute; inset: 0; pointer-events: none;
